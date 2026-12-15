@@ -1,0 +1,82 @@
+== Kiem tra lam sach (so dong / so cot):
+10866 21
+== Cau 1: da luu output/cau1_sap_xep_ngay_giam_dan.tsv
+== Cau 2: 350 phim, da luu output/cau2_diem_tren_7_5.tsv
+== Cau 3: Doanh thu cao nhat
+2781505847	Avatar
+== Cau 3: Doanh thu thap nhat (bo phim revenue = 0 vi thieu du lieu)
+2	Shattered Glass
+2	Mallrats
+== Cau 4: Tong doanh thu
+432719225875
+== Cau 5: Top 10 loi nhuan
+2544505847	Avatar
+1868178225	Star Wars: The Force Awakens
+1645034188	Titanic
+1363528810	Jurassic World
+1316249360	Furious 7
+1299557910	The Avengers
+1202817822	Harry Potter and the Deathly Hallows: Part 2
+1125035767	Avengers: Age of Ultron
+1124219009	Frozen
+1084279658	The Net
+== Cau 6: Dao dien nhieu phim nhat
+  46 Woody Allen
+== Cau 6: Dien vien dong nhieu phim nhat
+  72 Robert De Niro
+== Cau 7: So phim theo the loai
+4760 Drama
+3793 Comedy
+2907 Thriller
+2384 Action
+1712 Romance
+1637 Horror
+1471 Adventure
+1354 Crime
+1231 Family
+1229 Science Fiction
+ 916 Fantasy
+ 810 Mystery
+ 699 Animation
+ 520 Documentary
+ 408 Music
+ 334 History
+ 270 War
+ 188 Foreign
+ 167 TV Movie
+ 165 Western
+== Cau 8a: Chat luong du lieu - so phim thieu doanh thu / kinh phi
+revenue=0: 6016  budget=0: 5696
+== Cau 8b: Ty le doanh thu/kinh phi theo the loai (>=50 phim)
+3.34	201	Animation
+3.25	425	Family
+3.21	136	Music
+3.14	667	Romance
+3.12	749	Adventure
+3.09	396	Fantasy
+3.09	463	Horror
+2.94	1358	Comedy
+2.93	519	Science Fiction
+2.77	1085	Action
+2.65	1756	Drama
+2.62	1204	Thriller
+2.60	344	Mystery
+2.55	651	Crime
+2.51	119	War
+2.00	129	History
+1.65	52	Western
+== Cau 8c: Ty le phim lo (revenue < budget)
+1072/3854 = 27.8%
+== Cau 8d: Dao dien diem TB cao nhat (>=5 phim, >=50 luot vote)
+7.58	9	Christopher Nolan
+7.52	9	Quentin Tarantino
+7.39	9	Stanley Kubrick
+7.36	5	Joss Whedon
+7.31	9	Wes Anderson
+== Cau 8e: So phim theo thap ky
+ 362 1960
+ 508 1970
+1063 1980
+1765 1990
+3562 2000
+3605 2010
